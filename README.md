@@ -1,0 +1,2 @@
+# projetTP_DL_S2
+Ce projet implémente un Graph Attention Network (GAT) en TensorFlow pour la classification automatique de l'autisme (ASD vs contrôles) à partir des matrices de connectivité fonctionnelle cérébrale issues de la base de données ABIDE (atlas Harvard-Oxford, 110 régions). Le modèle s'appuie sur deux couches GAT avec mécanisme multi-têtes d'attention, suivies de couches fully connected. L'entraînement repose sur une validation croisée 5-fold, un optimiseur Adam (lr=0.0002) et un early stopping, avec évaluation finale par accuracy, F1-score et AUC-ROC.
